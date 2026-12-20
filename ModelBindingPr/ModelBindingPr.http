@@ -1,0 +1,74 @@
+@ModelBindingPr_HostAddress = http://localhost:5203
+@products = {{ModelBindingPr_HostAddress}}/api/products
+
+### 1. Create product — 201 Created, new Id
+POST {{products}}
+Content-Type: application/json
+
+{
+  "name": "HttpTestProduct",
+  "price": 10.5
+}
+
+> {%
+    client.test("Create product returns 201 Created", function() {
+        client.assert(response.status === 201, "Expected status 201");
+        client.assert(response.body.id > 0, "Expected a new product Id");
+    });
+    client.global.set("productId", response.body.id);
+%}
+
+### 2. Read by Id — 200 OK
+GET {{products}}/{{productId}}
+Accept: application/json
+
+> {%
+    client.test("Get product by Id returns 200 OK", function() {
+        client.assert(response.status === 200, "Expected status 200");
+    });
+%}
+
+### 3. Update product — 200 OK
+PUT {{products}}/{{productId}}
+Content-Type: application/json
+
+{
+  "id": {{productId}},
+  "name": "HttpTestProductUpdated",
+  "price": 20.5
+}
+
+> {%
+    client.test("Update product returns 200 OK", function() {
+        client.assert(response.status === 200, "Expected status 200");
+    });
+%}
+
+### 4. Search by part of name — 200 OK
+GET {{products}}/search?name=HttpTest
+Accept: application/json
+
+> {%
+    client.test("Search products returns 200 OK", function() {
+        client.assert(response.status === 200, "Expected status 200");
+    });
+%}
+
+### 5. Delete product — 204 No Content
+DELETE {{products}}/{{productId}}
+
+> {%
+    client.test("Delete product returns 204 No Content", function() {
+        client.assert(response.status === 204, "Expected status 204");
+    });
+%}
+
+### 6. Read the same Id again — 404 Not Found
+GET {{products}}/{{productId}}
+Accept: application/json
+
+> {%
+    client.test("Get deleted product returns 404 Not Found", function() {
+        client.assert(response.status === 404, "Expected status 404");
+    });
+%}
