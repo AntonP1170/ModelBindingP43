@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ModelBindingPr")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2bc158b5125334caadd7ce8571c45ae9e24f04f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("ModelBindingPr")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ModelBindingPr")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

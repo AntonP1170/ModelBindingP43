@@ -131,3 +131,9 @@
 /home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/obj/Debug/net10.0/ModelBindingPr.pdb
 /home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/obj/Debug/net10.0/ModelBindingPr.genruntimeconfig.cache
 /home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/obj/Debug/net10.0/ref/ModelBindingPr.dll
+/home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/obj/Debug/net10.0/ModelBindingPr.sourcelink.json
+/home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/bin/Debug/net10.0/ModelBindingPr.xml
+/home/anton/RiderProjects/ModelBindingPr/ModelBindingPr/obj/Debug/net10.0/ModelBindingPr.xml
